@@ -50,3 +50,7 @@ Declared in `main/idf_component.yml`:
 - OTA updates can be triggered from HomeKit via the LCM-provided characteristic.
 - Holding the button for 10 seconds performs a full lifecycle factory reset and restarts the device.
 - The identify routine blinks the blue LED and restores the prior relay state when finished.
+
+## Documentation
+
+The full guide with wiring, background and photos is on StudioPieters: https://www.studiopieters.nl/esp32-smart-connect-plug/
